@@ -104,3 +104,13 @@
     - "深度学习"
     - "GUI"
     - "开源"
+
+- name: "Motion Transfer AI"
+  url: "https://motiontransfer.app/"
+  img: "https://www.motiontransfer.app/icon.png"
+  description: "用参考视频让照片动起来：上传角色照片和动作参考视频或模板，生成角色动作视频"
+  tags:
+    - "AI视频"
+    - "动作迁移"
+    - "照片动起来"
+    - "角色动画"
