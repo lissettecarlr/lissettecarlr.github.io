@@ -1,0 +1,30 @@
+---
+import type { Site } from "../lib/data";
+
+interface Props {
+  site: Site;
+  class?: string;
+}
+
+const { site, class: className } = Astro.props;
+---
+
+<span
+  class:list={["fav-icon relative grid shrink-0 place-items-center overflow-hidden font-semibold text-white", className]}
+  style={`background: linear-gradient(135deg, oklch(70% 0.16 ${site.hue}), oklch(58% 0.18 ${(site.hue + 40) % 360}))`}
+>
+  {site.initial}
+  {
+    site.img && (
+      <img
+        src={site.img}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        referrerpolicy="no-referrer"
+        class="absolute inset-0 size-full bg-white object-contain p-1.5 dark:bg-slate-100"
+        onerror="this.remove()"
+      />
+    )
+  }
+</span>

@@ -1,0 +1,85 @@
+---
+import type { Site } from "../lib/data";
+import Favicon from "./Favicon.astro";
+
+interface Props {
+  site: Site;
+}
+
+const { site } = Astro.props;
+const shownTags = site.tags.slice(0, 3);
+const extraTags = site.tags.length - shownTags.length;
+---
+
+<article class="card group" data-card data-i={site.index}>
+  <a
+    href={site.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="absolute inset-0 z-0 rounded-[inherit] focus-visible:outline-2 focus-visible:outline-violet-500"
+    data-visit={site.index}
+  >
+    <span class="sr-only">{site.name}</span>
+  </a>
+
+  <div class="pointer-events-none relative flex items-start gap-2.5 sm:gap-3">
+    <Favicon site={site} class="size-8 rounded-lg text-sm sm:size-10 sm:rounded-xl sm:text-base" />
+    <div class="min-w-0 flex-1">
+      <div class="flex items-center gap-1.5">
+        <h4 class="truncate text-sm font-semibold text-slate-800 sm:text-[15px] dark:text-slate-100">{site.name}</h4>
+        {
+          site.overseas && (
+            <span
+              class="health pointer-events-auto"
+              data-level="overseas"
+              title="2026-12-21 实测：国内直连不可达，需要代理访问"
+            >
+              海外
+            </span>
+          )
+        }
+        {
+          site.health && (
+            <span class="health pointer-events-auto" data-level={site.health.level} title={site.health.title}>
+              {site.health.label}
+            </span>
+          )
+        }
+      </div>
+      <p class="truncate text-xs text-slate-500 dark:text-slate-400">{site.host}</p>
+    </div>
+    <button
+      type="button"
+      class="star-btn pointer-events-auto -mr-1 -mt-1 rounded-lg p-1.5 text-slate-400 opacity-0 transition hover:bg-white/70 hover:text-amber-500 focus-visible:opacity-100 group-hover:opacity-100 data-[on]:text-amber-500 data-[on]:opacity-100 dark:hover:bg-white/10 [@media(hover:none)]:opacity-60"
+      data-star={site.index}
+      aria-label={`收藏 ${site.name}`}
+    >
+      <svg class="size-4" fill="none" aria-hidden="true"><use href="#i-star"></use></svg>
+    </button>
+  </div>
+
+  <p
+    class="pointer-events-none relative mt-2 line-clamp-2 text-xs leading-[1.125rem] text-slate-600 sm:mt-3 sm:min-h-[2.5rem] sm:text-[13px] sm:leading-5 dark:text-slate-300"
+  >
+    {site.description}
+  </p>
+
+  <div
+    class="pointer-events-none relative mt-3 hidden flex-wrap items-center gap-1.5 sm:flex [&_button]:pointer-events-auto"
+  >
+    {
+      shownTags.map((tag) => (
+        <button type="button" class="tag" data-tag={tag}>
+          {tag}
+        </button>
+      ))
+    }
+    {
+      extraTags > 0 && (
+        <span class="text-[11px] text-slate-400" title={site.tags.slice(3).join("、")}>
+          +{extraTags}
+        </span>
+      )
+    }
+  </div>
+</article>

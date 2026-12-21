@@ -1,0 +1,70 @@
+title: 导航
+description: 用于保存平日收藏的各个网站和仓库，减少浏览器书签栏负担
+favicon: /images/jiu-192x192.png
+logo: /images/jiu-192x192.png
+since: 2024
+
+author:
+  name: kuon
+
+# 命令面板中没有本站结果时，提供的外部搜索；{q} 为关键词占位
+engines:
+  - name: Google
+    url: https://www.google.com/search?q={q}
+  - name: Bing
+    url: https://www.bing.com/search?q={q}
+  - name: 百度
+    url: https://www.baidu.com/s?wd={q}
+  - name: GitHub
+    url: https://github.com/search?q={q}&type=repositories
+
+# 图标名取自 Lucide：https://lucide.dev/icons/
+# config 对应 data/sites/<config>.yml
+menu:
+  - name: 搜索与知识
+    icon: search
+    submenu:
+      - { name: 信息搜索, icon: search, config: 搜索与知识/信息搜索 }
+      - { name: 公共数据, icon: database, config: 搜索与知识/公共数据 }
+      - { name: 学习与考试, icon: graduation-cap, config: 搜索与知识/学习与考试 }
+      - { name: 学术资源, icon: book-open, config: 搜索与知识/学术资源 }
+      - { name: 技术资讯, icon: newspaper, config: 搜索与知识/技术资讯 }
+      - { name: 社区, icon: users, config: 搜索与知识/社区 }
+      - { name: 翻译与文档, icon: languages, config: 搜索与知识/翻译与文档 }
+      - { name: 项目发现, icon: telescope, config: 搜索与知识/项目发现 }
+
+  - name: 创作与处理
+    icon: pen-tool
+    submenu:
+      - { name: 图片, icon: image, config: 创作与处理/图片 }
+      - { name: 摄影与素材, icon: camera, config: 创作与处理/摄影与素材 }
+      - { name: 文本, icon: file-text, config: 创作与处理/文本 }
+      - { name: 视频, icon: video, config: 创作与处理/视频 }
+      - { name: 音频, icon: headphones, config: 创作与处理/音频 }
+
+  - name: 开发与运维
+    icon: code
+    submenu:
+      - { name: 云与托管, icon: cloud, config: 开发与运维/云与托管 }
+      - { name: 存储与传输, icon: arrow-left-right, config: 开发与运维/存储与传输 }
+      - { name: 开发工具, icon: terminal, config: 开发与运维/开发工具 }
+      - { name: 系统软件, icon: monitor, config: 开发与运维/系统软件 }
+      - { name: 网络与安全, icon: shield, config: 开发与运维/网络与安全 }
+      - { name: 网络工具, icon: network, config: 开发与运维/网络工具 }
+
+  - name: 娱乐与内容
+    icon: clapperboard
+    submenu:
+      - { name: 动漫, icon: sparkles, config: 娱乐与内容/动漫 }
+      - { name: 壁纸, icon: wallpaper, config: 娱乐与内容/壁纸 }
+      - { name: 影视, icon: film, config: 娱乐与内容/影视 }
+      - { name: 游戏, icon: gamepad-2, config: 娱乐与内容/游戏 }
+      - { name: 直播, icon: radio-tower, config: 娱乐与内容/直播 }
+      - { name: 音乐, icon: music, config: 娱乐与内容/音乐 }
+
+  - name: 生活与服务
+    icon: concierge-bell
+    submenu:
+      - { name: 实用服务, icon: wrench, config: 生活与服务/实用服务 }
+      - { name: 购物, icon: shopping-cart, config: 生活与服务/购物 }
+      - { name: 金融, icon: chart-line, config: 生活与服务/金融 }

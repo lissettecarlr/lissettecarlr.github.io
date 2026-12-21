@@ -1,0 +1,260 @@
+---
+import "../styles/global.css";
+import Icon from "../components/Icon.astro";
+import SiteCard from "../components/SiteCard.astro";
+import { loadData } from "../lib/data";
+
+const { meta, groups, sites, checkedAt } = loadData();
+const unhealthy = sites.filter((site) => site.health).length;
+
+const clientData = {
+  engines: meta.engines,
+  sites: sites.map((site) => ({
+    n: site.name,
+    u: site.url,
+    s: site.section,
+    d: site.description,
+    t: site.tags,
+    k: site.keys,
+  })),
+};
+const clientJson = JSON.stringify(clientData).replaceAll("<", "\\u003c");
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{meta.title}</title>
+    <meta name="description" content={meta.description} />
+    <link rel="icon" href={meta.favicon} />
+    <meta name="theme-color" content="#eef1f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0c16" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      (() => {
+        const saved = localStorage.getItem("nav:theme");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+  </head>
+
+  <body class="min-h-dvh font-sans text-slate-800 antialiased dark:text-slate-100">
+    <div class="aurora" aria-hidden="true"></div>
+    <svg class="hidden" aria-hidden="true">
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"
+        ></path>
+      </symbol>
+    </svg>
+
+    <div
+      id="drawer-mask"
+      class="fixed inset-0 z-30 hidden bg-slate-900/30 backdrop-blur-sm lg:hidden"
+      aria-hidden="true"
+    >
+    </div>
+
+    <aside
+      id="sidebar"
+      class="glass fixed inset-y-3 left-3 z-40 flex w-64 -translate-x-[110%] flex-col rounded-3xl shadow-xl shadow-slate-900/5 transition-transform duration-300 data-[open]:translate-x-0 lg:translate-x-0"
+    >
+      <a href="#" class="flex items-center gap-3 px-5 pt-5 pb-4">
+        <img src={meta.logo} alt="" class="size-10 rounded-2xl shadow-md shadow-violet-500/20" />
+        <div>
+          <div class="text-lg font-bold tracking-tight">{meta.title}</div>
+          <div class="text-xs text-slate-500 dark:text-slate-400">{sites.length} 个站点</div>
+        </div>
+      </a>
+
+      <nav class="min-h-0 flex-1 space-y-4 overflow-y-auto px-3 pb-4 [scrollbar-width:thin]">
+        {
+          groups.map((group) => (
+            <div>
+              <div class="flex items-center gap-2 px-2 pb-1.5 text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
+                <Icon name={group.icon} class="size-3.5" />
+                {group.name}
+              </div>
+              <ul class="space-y-0.5">
+                {group.sections.map((section) => (
+                  <li>
+                    <a
+                      href={`#${section.id}`}
+                      class="nav-link flex items-center gap-2.5 rounded-xl px-2.5 py-1.5 text-sm text-slate-600 transition hover:bg-white/60 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white"
+                      data-nav={section.id}
+                    >
+                      <Icon name={section.icon} class="size-4 opacity-70" />
+                      <span class="flex-1 truncate">{section.name}</span>
+                      <span class="text-[11px] tabular-nums text-slate-400">{section.sites.length}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </nav>
+    </aside>
+
+    <div class="lg:pl-[17.5rem]">
+      <header class="sticky top-0 z-20 px-3 pt-3 sm:px-6">
+        <div class="glass flex items-center gap-2 rounded-2xl p-2 shadow-lg shadow-slate-900/5">
+          <button
+            id="menu-btn"
+            type="button"
+            class="rounded-xl p-2 text-slate-500 hover:bg-white/60 lg:hidden dark:hover:bg-white/10"
+            aria-label="打开分类"
+          >
+            <Icon name="menu" class="size-5" />
+          </button>
+
+          <label class="flex min-w-0 flex-1 items-center gap-2 rounded-xl bg-white/60 px-3 ring-violet-400/60 focus-within:ring-2 dark:bg-white/5">
+            <Icon name="search" class="size-4 shrink-0 text-slate-400" />
+            <input
+              id="search"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="搜索名称、描述、标签，支持拼音 / 首字母，#标签 精确筛选"
+              class="h-10 min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-slate-400 [&::-webkit-search-cancel-button]:hidden"
+            />
+            <span id="result-count" class="hidden shrink-0 text-xs text-slate-400 tabular-nums"></span>
+            <button
+              id="search-clear"
+              type="button"
+              class="hidden rounded-md p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+              aria-label="清空"
+            >
+              <Icon name="x" class="size-4" />
+            </button>
+            <kbd class="kbd hidden sm:inline">/</kbd>
+          </label>
+
+          <button
+            id="palette-btn"
+            type="button"
+            class="hidden items-center gap-2 rounded-xl px-3 py-2 text-sm text-slate-500 hover:bg-white/60 sm:flex dark:hover:bg-white/10"
+            title="命令面板"
+          >
+            <Icon name="command" class="size-4" />
+            <kbd class="kbd">Ctrl K</kbd>
+          </button>
+
+          <button
+            id="theme-btn"
+            type="button"
+            class="rounded-xl p-2 text-slate-500 hover:bg-white/60 dark:hover:bg-white/10"
+            aria-label="切换主题"
+          >
+            <Icon name="sun" class="hidden size-5 dark:block" />
+            <Icon name="moon" class="size-5 dark:hidden" />
+          </button>
+        </div>
+      </header>
+
+      <main class="px-3 pt-6 pb-16 sm:px-6">
+        <section id="personal" class="mb-10 hidden">
+          <div id="recent-wrap" class="mb-6 hidden">
+            <h2 class="mb-3 flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
+              <Icon name="history" class="size-4" />
+              最近访问
+              <button id="recent-clear" type="button" class="ml-auto text-xs font-normal hover:text-violet-600">
+                清空
+              </button>
+            </h2>
+            <div id="recent" class="flex flex-wrap gap-2"></div>
+          </div>
+          <div id="favs-wrap" class="hidden">
+            <h2 class="mb-3 flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
+              <Icon name="star" class="size-4" />
+              我的收藏
+            </h2>
+            <div id="favs" class="site-grid"></div>
+          </div>
+        </section>
+
+        {
+          groups.map((group) => (
+            <div class="mb-12" data-group>
+              <h2 class="mb-5 flex items-center gap-2.5 text-xl font-bold tracking-tight">
+                <span class="grid size-8 place-items-center rounded-xl bg-gradient-to-br from-violet-500 to-sky-500 text-white shadow-md shadow-violet-500/30">
+                  <Icon name={group.icon} class="size-4" />
+                </span>
+                {group.name}
+              </h2>
+              {group.sections.map((section) => (
+                <section id={section.id} class="mb-8" data-section>
+                  <h3 class="mb-3 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300">
+                    <Icon name={section.icon} class="size-4 text-violet-500" />
+                    {section.name}
+                    <span class="font-normal text-slate-400" data-count>
+                      {section.sites.length}
+                    </span>
+                  </h3>
+                  <div class="site-grid">
+                    {section.sites.map((site) => (
+                      <SiteCard site={site} />
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          ))
+        }
+
+        <div id="empty" class="hidden py-24 text-center">
+          <Icon name="search-x" class="mx-auto size-10 text-slate-300 dark:text-slate-600" />
+          <p class="mt-4 text-slate-500">本站没有匹配的书签</p>
+          <div id="empty-engines" class="mt-4 flex flex-wrap justify-center gap-2"></div>
+        </div>
+
+        <footer class="mt-8 text-center text-xs text-slate-400">
+          © {meta.since}–{year} {meta.author.name} · {meta.description}
+          {
+            checkedAt && (
+              <p class="mt-1">
+                链接检测于 {checkedAt.slice(0, 10)}（海外节点），{unhealthy} 个站点受限或异常，悬停角标查看详情
+              </p>
+            )
+          }
+        </footer>
+      </main>
+    </div>
+
+    <dialog
+      id="palette"
+      class="glass m-auto mt-[12vh] w-[min(40rem,calc(100vw-1.5rem))] overflow-hidden rounded-2xl p-0 text-slate-800 shadow-2xl backdrop:bg-transparent dark:text-slate-100"
+    >
+      <div class="flex items-center gap-3 border-b border-slate-900/5 px-4 dark:border-white/10">
+        <Icon name="search" class="size-5 text-slate-400" />
+        <input
+          id="palette-input"
+          type="text"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="跳转到站点，或用外部引擎搜索…"
+          class="h-14 flex-1 bg-transparent text-base outline-none placeholder:text-slate-400"
+        />
+        <kbd class="kbd">Esc</kbd>
+      </div>
+      <ul id="palette-list" role="listbox" class="max-h-[min(60vh,28rem)] overflow-y-auto p-2"></ul>
+      <div class="flex gap-4 border-t border-slate-900/5 px-4 py-2 text-[11px] text-slate-400 dark:border-white/10">
+        <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> 选择</span>
+        <span><kbd class="kbd">Enter</kbd> 打开</span>
+        <span class="ml-auto">空输入时显示收藏与最近访问</span>
+      </div>
+    </dialog>
+
+    <script is:inline id="nav-data" type="application/json" set:html={clientJson} />
+    <script>
+      import "../scripts/app";
+    </script>
+  </body>
+</html>

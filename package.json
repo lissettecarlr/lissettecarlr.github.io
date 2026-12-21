@@ -1,26 +1,28 @@
 {
-  "name": "hexo-site",
-  "version": "0.0.0",
+  "name": "nav",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "build": "hexo generate",
-    "clean": "hexo clean",
-    "deploy": "hexo deploy",
-    "server": "hexo server"
+    "dev": "astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "check-links": "node check-sites.mjs",
+    "health": "node check-sites.mjs --json data/.generated/health.json",
+    "icons": "node scripts/fetch-icons.mjs",
+    "validate": "node scripts/validate-data.mjs"
   },
-  "hexo": {
-    "version": "7.2.0"
+  "engines": {
+    "node": ">=22"
   },
   "dependencies": {
-    "hexo": "^7.0.0",
-    "hexo-generator-archive": "^2.0.0",
-    "hexo-generator-category": "^2.0.0",
-    "hexo-generator-index": "^3.0.0",
-    "hexo-generator-tag": "^2.0.0",
-    "hexo-renderer-ejs": "^2.0.0",
-    "hexo-renderer-marked": "^6.0.0",
-    "hexo-renderer-stylus": "^3.0.0",
-    "hexo-server": "^3.0.0",
-    "hexo-theme-landscape": "^1.0.0"
+    "@iconify-json/lucide": "^1.2.168",
+    "@iconify/utils": "^3.1.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "js-yaml": "^5.6.1",
+    "pinyin-pro": "^3.29.5",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   }
 }

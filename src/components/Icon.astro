@@ -1,0 +1,21 @@
+---
+import { icons } from "@iconify-json/lucide";
+import { getIconData, iconToHTML, iconToSVG, replaceIDs } from "@iconify/utils";
+
+interface Props {
+  name: string;
+  class?: string;
+}
+
+const { name, class: className = "size-4" } = Astro.props;
+const data = getIconData(icons, name);
+if (!data) throw new Error(`Lucide 图标不存在：${name}`);
+const { attributes, body } = iconToSVG(data);
+const svg = iconToHTML(replaceIDs(body), {
+  ...attributes,
+  class: className,
+  "aria-hidden": "true",
+});
+---
+
+<Fragment set:html={svg} />

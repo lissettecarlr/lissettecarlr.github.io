@@ -1,0 +1,257 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans:
+    "Inter", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui,
+    sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+    background: #eef1f8;
+  }
+  html.dark {
+    color-scheme: dark;
+    background: #0a0c16;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  [data-section] {
+    scroll-margin-top: 6rem;
+  }
+  ::selection {
+    background: rgb(139 92 246 / 0.25);
+  }
+}
+
+@layer components {
+  /* 只动 transform，避免大面积 blur 动画拖帧 */
+  .aurora {
+    position: fixed;
+    inset: -20%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(38% 34% at 14% 18%, oklch(78% 0.16 300 / 0.55), transparent 70%),
+      radial-gradient(34% 40% at 86% 12%, oklch(80% 0.14 225 / 0.55), transparent 70%),
+      radial-gradient(44% 40% at 72% 86%, oklch(84% 0.13 165 / 0.45), transparent 70%),
+      radial-gradient(30% 30% at 22% 82%, oklch(84% 0.13 35 / 0.4), transparent 70%);
+    animation: aurora-drift 45s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  .dark .aurora {
+    opacity: 0.5;
+  }
+
+  .glass {
+    background: rgb(255 255 255 / 0.55);
+    border: 1px solid rgb(255 255 255 / 0.65);
+    backdrop-filter: blur(22px) saturate(170%);
+    -webkit-backdrop-filter: blur(22px) saturate(170%);
+  }
+  .dark .glass {
+    background: rgb(16 19 34 / 0.6);
+    border-color: rgb(255 255 255 / 0.08);
+  }
+
+  /* 卡片不做 backdrop-filter：230 张卡片同时模糊会明显掉帧 */
+  .card {
+    position: relative;
+    display: block;
+    padding: 1rem;
+    border-radius: 1.1rem;
+    background: rgb(255 255 255 / 0.58);
+    border: 1px solid rgb(255 255 255 / 0.75);
+    box-shadow:
+      0 1px 2px rgb(15 23 42 / 0.04),
+      0 6px 20px -10px rgb(15 23 42 / 0.15);
+    transition:
+      transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 0.25s,
+      background-color 0.25s;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+      260px circle at var(--mx, 50%) var(--my, 50%),
+      rgb(139 92 246 / 0.16),
+      transparent 65%
+    );
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    background: rgb(255 255 255 / 0.8);
+    box-shadow:
+      0 2px 4px rgb(15 23 42 / 0.04),
+      0 16px 36px -14px rgb(91 33 182 / 0.3);
+  }
+  .card:hover::before {
+    opacity: 1;
+  }
+  .dark .card {
+    background: rgb(255 255 255 / 0.045);
+    border-color: rgb(255 255 255 / 0.07);
+    box-shadow: 0 6px 24px -12px rgb(0 0 0 / 0.6);
+  }
+  .dark .card:hover {
+    background: rgb(255 255 255 / 0.08);
+    box-shadow: 0 18px 40px -16px rgb(124 58 237 / 0.45);
+  }
+  .dark .card::before {
+    background: radial-gradient(
+      260px circle at var(--mx, 50%) var(--my, 50%),
+      rgb(167 139 250 / 0.14),
+      transparent 65%
+    );
+  }
+
+  .site-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+  @media (width >= 40rem) {
+    .site-grid {
+      grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+      gap: 0.75rem;
+    }
+  }
+  @media (width < 40rem) {
+    .card {
+      padding: 0.75rem;
+      border-radius: 0.9rem;
+    }
+  }
+
+  .health {
+    flex-shrink: 0;
+    border-radius: 0.375rem;
+    padding: 0 0.3rem;
+    font-size: 10px;
+    line-height: 1rem;
+    font-weight: 500;
+    cursor: help;
+  }
+  .health[data-level="overseas"] {
+    color: rgb(3 105 161);
+    background: rgb(14 165 233 / 0.14);
+  }
+  .dark .health[data-level="overseas"] {
+    color: rgb(125 211 252);
+    background: rgb(14 165 233 / 0.2);
+  }
+  .health[data-level="restricted"] {
+    color: rgb(180 83 9);
+    background: rgb(245 158 11 / 0.15);
+  }
+  .health[data-level="down"] {
+    color: rgb(190 18 60);
+    background: rgb(244 63 94 / 0.14);
+  }
+  .dark .health[data-level="restricted"] {
+    color: rgb(252 211 77);
+    background: rgb(245 158 11 / 0.18);
+  }
+  .dark .health[data-level="down"] {
+    color: rgb(253 164 175);
+    background: rgb(244 63 94 / 0.2);
+  }
+
+  .tag {
+    position: relative;
+    z-index: 1;
+    border-radius: 999px;
+    padding: 0.125rem 0.55rem;
+    font-size: 11px;
+    line-height: 1.25rem;
+    color: rgb(91 33 182);
+    background: rgb(139 92 246 / 0.1);
+    transition: background-color 0.15s;
+  }
+  .tag:hover {
+    background: rgb(139 92 246 / 0.22);
+  }
+  .dark .tag {
+    color: rgb(221 214 254);
+    background: rgb(167 139 250 / 0.14);
+  }
+  .dark .tag:hover {
+    background: rgb(167 139 250 / 0.28);
+  }
+
+  .nav-link[aria-current="true"] {
+    color: rgb(109 40 217);
+    background: rgb(139 92 246 / 0.12);
+  }
+  .dark .nav-link[aria-current="true"] {
+    color: rgb(221 214 254);
+    background: rgb(167 139 250 / 0.16);
+  }
+
+  .star-btn[data-on] svg {
+    fill: currentColor;
+  }
+
+  .kbd {
+    border-radius: 0.375rem;
+    border: 1px solid rgb(148 163 184 / 0.4);
+    padding: 0 0.35rem;
+    font-size: 11px;
+    line-height: 1.25rem;
+    color: rgb(100 116 139);
+    font-family: ui-monospace, monospace;
+  }
+
+  #palette::backdrop {
+    background: rgb(15 23 42 / 0.35);
+    backdrop-filter: blur(4px);
+  }
+  #palette[open] {
+    animation: palette-in 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .palette-item[aria-selected="true"] {
+    background: rgb(139 92 246 / 0.14);
+  }
+  .dark .palette-item[aria-selected="true"] {
+    background: rgb(167 139 250 / 0.18);
+  }
+}
+
+@keyframes aurora-drift {
+  to {
+    transform: translate3d(4%, -3%, 0) rotate(10deg) scale(1.08);
+  }
+}
+
+@keyframes palette-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .aurora,
+  #palette[open] {
+    animation: none;
+  }
+  .card,
+  .card:hover {
+    transition: none;
+    transform: none;
+  }
+}

@@ -3,38 +3,68 @@ name: Pages
 on:
   push:
     branches:
-      - main  # default branch
+      - main
+  schedule:
+    # 每周一 11:00（北京时间）重新检测链接与图标并重新部署
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      refresh_icons:
+        description: 忽略缓存，重新下载全部图标
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          # If your repository depends on submodule, please see: https://github.com/actions/checkout
-          submodules: recursive
-      - name: Use Node.js 18
-        uses: actions/setup-node@v4
-        with:
-          # Examples: 20, 18.19, >=16.20.2, lts/Iron, lts/Hydrogen, *, latest, current, node
-          # Ref: https://github.com/actions/setup-node#supported-version-syntax
-          node-version: '18'
-      - name: Cache NPM dependencies
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+
+      - name: Restore icon cache
         uses: actions/cache@v4
         with:
-          path: node_modules
-          key: ${{ runner.OS }}-npm-cache
-          restore-keys: |
-            ${{ runner.OS }}-npm-cache
-      - name: Install Dependencies
-        run: npm install
-      - name: Build
-        run: npm run build
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+          path: |
+            public/icons
+            data/.generated/icons.json
+          key: icons-${{ github.run_id }}
+          restore-keys: icons-
+
+      - name: Fetch icons
+        continue-on-error: true
+        run: npm run icons -- ${{ inputs.refresh_icons && '--force' || '' }}
+
+      - name: Check links
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm run health -- --timeout 10000 --concurrency 16 2>&1 | tee check-links.log
+
+      - name: Upload link-check log
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          path: ./public
+          name: check-links-${{ github.run_id }}
+          path: check-links.log
+          if-no-files-found: ignore
+
+      - name: Validate & Build
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
   deploy:
     needs: build
     permissions:
