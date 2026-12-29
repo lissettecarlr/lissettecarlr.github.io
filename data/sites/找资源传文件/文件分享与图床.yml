@@ -1,0 +1,81 @@
+- name: "LocalSend"
+  url: "https://github.com/localsend/localsend"
+  img: "/images/logos/github.png"
+  description: "开源跨平台局域网文件传输工具，无需外部服务器或互联网连接。"
+  tags:
+    - "文件传输"
+    - "局域网传输"
+    - "跨平台"
+    - "开源"
+
+- name: "Wormhole"
+  url: "https://wormhole.app/"
+  img: "https://wormhole.app/favicon.ico"
+  description: "使用端到端加密传输文件，分享链接会自动过期并支持较大文件。"
+  tags:
+    - "文件传输"
+    - "端到端加密"
+    - "临时分享"
+
+- name: "Send"
+  url: "https://send.vis.ee/"
+  img: "https://send.vis.ee/favicon-32x32.93522728.png"
+  description: "基于 Firefox Send 的临时文件分享服务，支持加密传输及过期控制。"
+  tags:
+    - "文件传输"
+    - "临时分享"
+    - "加密传输"
+
+- name: "Enclosed"
+  url: "https://github.com/CorentinTh/enclosed"
+  img: "/images/logos/github.png"
+  description: "可自托管的私密消息分享应用，支持端到端加密及阅后或到期销毁。"
+  tags:
+    - "加密消息"
+    - "临时分享"
+    - "自托管"
+    - "开源"
+
+- name: "Chitchatter"
+  url: "https://chitchatter.im/"
+  img: "https://chitchatter.im/favicon.ico"
+  description: "无需账户的点对点加密聊天应用，支持直接使用或自行部署。"
+  tags:
+    - "加密聊天"
+    - "点对点"
+    - "免登录"
+    - "自托管"
+
+- name: "SM.MS"
+  url: "https://s.ee/"
+  img: "https://sm.ms/favicon-32x32.png"
+  description: "原 SM.MS 图床已迁移至 S.EE，现提供短链接、文本及文件分享服务。"
+  tags:
+    - "网页应用"
+    - "图床"
+    - "文件分享"
+    - "免费增值"
+    - "国际"
+
+- name: "imgse"
+  url: "https://imgse.com/"
+  img: "https://imgse.com/content/images/system/favicon_1587118523486_91617a.png"
+  description: "图片上传与分享服务，支持访客上传；访客图片保存 24 小时，登录后可长期保存。"
+  tags:
+    - "网页应用"
+    - "图床"
+    - "免费增值"
+    - "免登录"
+    - "国际"
+
+- name: "流浪图床"
+  url: "https://p.sda1.dev/"
+  overseas: true
+  img: "https://p.sda1.dev/favicon.ico"
+  description: "基于 Serverless 的图片托管服务，单文件最大 5 MB，单次最多上传 100 个文件，支持 Markdown、HTML 和 BBCode 链接。"
+  tags:
+    - "网页应用"
+    - "图床"
+    - "免费"
+    - "免登录"
+    - "Markdown"

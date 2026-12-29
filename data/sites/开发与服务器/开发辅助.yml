@@ -1,0 +1,94 @@
+- name: "DevToys"
+  url: "https://devtoys.app/"
+  img: "https://devtoys.app/favicon/favicon-32x32.png"
+  description: "免费开源、注重隐私的跨平台开发者工具箱，内置格式转换、编码解码、哈希、文本比较等离线工具。"
+  tags:
+    - "客户端"
+    - "跨平台"
+    - "开源"
+    - "本地运行"
+    - "格式转换"
+
+- name: "JSON Crack"
+  url: "https://jsoncrack.com/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "将 JSON、YAML、XML、CSV 转换为交互式图表，并支持格式转换、JSON Schema 与类型生成。"
+  tags:
+    - "数据可视化"
+    - "JSON"
+    - "格式转换"
+    - "开源"
+
+- name: "HexEd.it"
+  url: "https://hexed.it/"
+  img: "https://hexed.it/favicon.ico"
+  description: "免费浏览器十六进制编辑器，可读取、分析、修改和导出字节及位数据。"
+  tags:
+    - "网页应用"
+    - "跨平台"
+    - "免费"
+    - "Hex编辑"
+    - "二进制分析"
+
+- name: "Open Lovable"
+  url: "https://github.com/firecrawl/open-lovable"
+  img: "/images/logos/github.png"
+  description: "Firecrawl 开源 AI 应用构建工具，可通过对话生成 React 应用，或根据网站重建现代 React 项目并自托管。"
+  tags:
+    - "网页应用"
+    - "React"
+    - "开源"
+    - "AI编程"
+    - "自托管"
+
+- name: "Netdata"
+  url: "https://github.com/netdata/netdata"
+  img: "/images/logos/github.png"
+  description: "开源全栈可观测平台，实时采集系统、容器、应用及网络指标，并提供告警和可视化。"
+  tags:
+    - "服务端"
+    - "跨平台"
+    - "开源"
+    - "系统监控"
+    - "可观测性"
+
+- name: "CF-Workers-docker.io"
+  url: "https://github.com/cmliu/CF-Workers-docker.io"
+  img: "/images/logos/github.png"
+  description: "使用 Cloudflare Workers 部署 Docker Registry 请求代理及镜像加速服务。"
+  tags:
+    - "Docker镜像"
+    - "Cloudflare Workers"
+    - "镜像代理"
+    - "开源"
+
+- name: "FauxID"
+  url: "https://fauxid.com/fake-name-generator"
+  img: "/images/favicon.ico"
+  description: "生成用于软件测试和示例数据的虚构身份、地址、支付及公司字段，并支持结构化导出。"
+  tags:
+    - "测试数据"
+    - "身份生成"
+    - "JSON"
+    - "CSV"
+
+- name: "US Address Generator"
+  url: "https://www.usaddrgen.com/zh/"
+  img: "/images/favicon.ico"
+  description: "生成美国格式的虚构姓名、地址、电话及其他测试字段，支持按州筛选。"
+  tags:
+    - "测试数据"
+    - "美国地址"
+    - "地址生成"
+    - "API"
+
+- name: "Real Address Generator"
+  url: "https://github.com/Adonis142857/Real-Address-Generator"
+  img: "/images/logos/github.png"
+  description: "开源测试地址生成器，可按多个国家和地区的地址格式生成填充数据。"
+  tags:
+    - "测试数据"
+    - "地址生成"
+    - "多国地址"
+    - "开源"

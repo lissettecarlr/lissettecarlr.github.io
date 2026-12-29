@@ -1,0 +1,94 @@
+- name: "wallhaven"
+  url: "https://wallhaven.cc/"
+  overseas: true
+  img: "https://wallhaven.cc/favicon.ico"
+  description: "高质量壁纸搜索、浏览与下载社区。"
+  tags:
+    - "壁纸"
+    - "图片搜索"
+    - "高清图片"
+
+- name: "Pinterest"
+  url: "https://www.pinterest.com/"
+  overseas: true
+  img: "https://www.pinterest.com/favicon.ico"
+  description: "图片发现、收藏与灵感分享平台，可用于视觉风格和摄影姿势参考。"
+  tags:
+    - "图片发现"
+    - "灵感参考"
+    - "图片收藏"
+
+- name: "动漫表情包"
+  url: "https://as2.bitinn.net/recent"
+  img: "/images/favicon.ico"
+  description: "AnimeShot，动漫表情包与图片素材站，可浏览近期上传。"
+  tags:
+    - "表情包"
+    - "图片素材"
+    - "动漫"
+
+- name: "iKaomoji"
+  url: "https://ikaomoji.com/"
+  img: "https://ikaomoji.com/favicon.ico"
+  description: "按情绪和主题分类的日式颜文字目录，支持点击复制。"
+  tags:
+    - "颜文字"
+    - "文本素材"
+    - "快速复制"
+
+- name: "500px"
+  url: "https://500px.com/"
+  overseas: true
+  img: "https://500px.com/favicon.ico"
+  description: "全球摄影师作品展示、发现与交流平台。"
+  tags:
+    - "摄影社区"
+    - "作品展示"
+    - "摄影作品"
+
+- name: "1x"
+  url: "https://1x.com/"
+  img: "https://1x.com/favicon.ico"
+  description: "人工策展的高质量摄影社区，提供作品评选、摄影师主页及照片销售。"
+  tags:
+    - "艺术摄影"
+    - "人工策展"
+    - "摄影社区"
+    - "作品展示"
+
+- name: "Camarts"
+  url: "https://camarts.app/"
+  img: "https://camarts.app/favicon.ico"
+  description: "提供摄影作品库和作品发现功能的摄影平台。"
+  tags:
+    - "摄影作品"
+    - "图片发现"
+    - "图片收藏"
+
+- name: "图虫人像摄影"
+  url: "https://portrait.tuchong.com/"
+  img: "/images/favicon.ico"
+  description: "图虫网人像摄影精选作品浏览与分享页面。"
+  tags:
+    - "人像摄影"
+    - "摄影作品"
+    - "作品展示"
+
+- name: "蜂鸟摄影论坛"
+  url: "https://bbs.fengniao.com/jinghua-101.html#p=2"
+  img: "https://bbs.fengniao.com/favicon.ico"
+  description: "蜂鸟网人像摄影精华作品浏览与摄影交流板块。"
+  tags:
+    - "摄影社区"
+    - "人像摄影"
+    - "作品展示"
+
+- name: "World Press Photo"
+  url: "https://www.worldpressphoto.org/"
+  img: "https://www.worldpressphoto.org/favicon.ico"
+  description: "世界新闻摄影基金会官网，发布年度摄影赛事、获奖作品、展览和教育项目。"
+  tags:
+    - "新闻摄影"
+    - "纪实摄影"
+    - "摄影比赛"
+    - "摄影展览"

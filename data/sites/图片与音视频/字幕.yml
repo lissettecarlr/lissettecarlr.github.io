@@ -1,0 +1,38 @@
+- name: "OpenSubtitles"
+  url: "https://www.opensubtitles.com/"
+  img: "https://www.opensubtitles.com/favicon.ico"
+  description: "多语种影视字幕数据库，支持按片名、IMDb 标识及语言搜索字幕。"
+  tags:
+    - "字幕搜索"
+    - "影视字幕"
+    - "多语言"
+
+- name: "字幕共享计划"
+  url: "https://github.com/foxofice/sub_share"
+  img: "/images/logos/github.png"
+  description: "以动画字幕为主的开源字幕数据库及检索工具，支持条件和类 SQL 查询。"
+  tags:
+    - "动漫字幕"
+    - "字幕搜索"
+    - "高级检索"
+    - "开源"
+
+- name: "33字幕"
+  url: "https://www.33subs.com/"
+  img: "https://www.33subs.com/favicon.ico"
+  description: "AI 字幕生成、语音转写及字幕翻译服务，支持视频、音频和播客。"
+  tags:
+    - "字幕生成"
+    - "语音转写"
+    - "字幕翻译"
+    - "多语言"
+
+- name: "Caption2Text"
+  url: "https://f-loat.github.io/caption2text/"
+  img: "https://f-loat.github.io/caption2text/favicon.ico"
+  description: "从 SRT、ASS 等字幕文件中移除时间轴及格式标记，提取纯文本。"
+  tags:
+    - "字幕处理"
+    - "文本提取"
+    - "格式转换"
+    - "开源"

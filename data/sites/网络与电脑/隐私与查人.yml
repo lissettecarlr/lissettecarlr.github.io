@@ -1,0 +1,68 @@
+- name: "Have I Been Pwned"
+  url: "https://haveibeenpwned.com/"
+  img: "https://haveibeenpwned.com/favicon.ico"
+  description: "查询邮箱或电话号码是否出现在已收录的数据泄露事件中，并提供密码泄露检查。"
+  tags:
+    - "数据泄露"
+    - "邮箱检测"
+    - "密码检测"
+    - "隐私"
+
+- name: "VirusTotal"
+  url: "https://www.virustotal.com/gui/home/upload"
+  img: "https://www.virustotal.com/gui/images/favicon.svg"
+  description: "使用多种安全引擎和情报源分析文件、URL、域名及 IP；提交内容可能与安全社区共享。"
+  tags:
+    - "恶意软件分析"
+    - "URL检测"
+    - "威胁情报"
+    - "文件检测"
+
+- name: "BrowserScan"
+  url: "https://www.browserscan.net/zh"
+  img: "https://www.browserscan.net/favicon.ico"
+  description: "检查浏览器指纹、IP、WebRTC、DNS、时区及软硬件环境等可识别信息。"
+  tags:
+    - "浏览器指纹"
+    - "隐私"
+    - "IP查询"
+    - "WebRTC"
+
+- name: "Steganography"
+  url: "https://github.com/7thSamurai/steganography"
+  img: "/images/logos/github.png"
+  description: "C++ 图像隐写项目，使用最低有效位方法将文件数据隐藏在图像中。"
+  tags:
+    - "图像隐写"
+    - "LSB"
+    - "C++"
+    - "开源"
+
+- name: "IDCrawl"
+  url: "https://www.idcrawl.com"
+  img: "/images/favicon.ico"
+  description: "按姓名、用户名、邮箱或电话号码聚合搜索公开社交资料及网页信息。"
+  tags:
+    - "人物搜索"
+    - "用户名搜索"
+    - "社交资料"
+
+- name: "FaceCheck.ID"
+  url: "https://facecheck.id"
+  img: "/images/favicon.ico"
+  description: "通过上传人脸照片反向搜索公开网页和社交平台中的相似人脸结果。"
+  tags:
+    - "人脸搜索"
+    - "反向图片搜索"
+    - "人物搜索"
+    - "AI"
+
+- name: "Maigret"
+  url: "https://github.com/soxoj/maigret"
+  img: "/images/logos/github.png"
+  description: "开源用户名 OSINT 工具，可在大量网站中查找用户名关联的公开账户。"
+  tags:
+    - "用户名搜索"
+    - "OSINT"
+    - "账户发现"
+    - "开源"

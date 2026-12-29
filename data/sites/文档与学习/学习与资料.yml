@@ -1,0 +1,80 @@
+- name: "arXiv"
+  url: "https://arxiv.org/"
+  img: "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+  description: "开放获取的学术预印本存储库，覆盖物理、数学、计算机科学、统计学、经济学等领域。"
+  tags:
+    - "学术论文"
+    - "预印本"
+    - "开放获取"
+    - "科研"
+
+- name: "OALib"
+  url: "https://www.oalib.com/"
+  img: "https://www.oalib.com/favicon.ico"
+  description: "Open Access Library 提供开放获取学术文章检索，并展示期刊与出版相关入口。"
+  tags:
+    - "学术论文"
+    - "开放获取"
+    - "文献检索"
+    - "英文"
+
+- name: "Desmos 图形计算器"
+  url: "https://www.desmos.com/calculator?lang=zh-CN"
+  img: "https://www.desmos.com/favicon.ico"
+  description: "浏览器图形计算器，可绘制函数、表格、参数方程及数据图形。"
+  tags:
+    - "网页应用"
+    - "免费"
+    - "数学"
+    - "图形计算器"
+    - "函数绘图"
+
+- name: "考试酷"
+  url: "https://www.examcoo.com/index/ku"
+  img: "https://www.examcoo.com/favicon.ico"
+  description: "免费考试与电子作业平台，提供学历、职业资格、外语和计算机等分类题库及组卷功能。"
+  tags:
+    - "考试"
+    - "题库"
+    - "电子作业"
+    - "免费"
+
+- name: "Wayback Machine"
+  url: "https://web.archive.org/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "Internet Archive 提供的网页存档服务，可按网址和时间查看网站的历史快照。"
+  tags:
+    - "网页存档"
+    - "历史快照"
+    - "互联网档案"
+
+- name: "世界银行公开数据"
+  url: "https://data.worldbank.org.cn/"
+  img: "/images/favicon.ico"
+  description: "免费开放的全球发展数据平台，可按经济体或指标浏览经济、教育、健康、贫困和环境等统计数据。"
+  tags:
+    - "开放数据"
+    - "发展指标"
+    - "宏观统计"
+    - "全球"
+
+- name: "科学辟谣"
+  url: "https://www.cdstm.cn/subjects/kxlyb/"
+  img: "/images/favicon.ico"
+  description: "中国数字科技馆的每月科学流言榜，围绕健康、生活和科技话题发布科学辟谣内容。"
+  tags:
+    - "科学辟谣"
+    - "科普"
+    - "事实核查"
+    - "中国"
+
+- name: "城市租房手册"
+  url: "https://zufang.ababtools.com/guide"
+  img: "/images/favicon.ico"
+  description: "面向城市租房者的全流程指南，涵盖租前准备、看房、合同签订、入住管理和退租注意事项。"
+  tags:
+    - "租房"
+    - "生活指南"
+    - "合同"
+    - "住房"

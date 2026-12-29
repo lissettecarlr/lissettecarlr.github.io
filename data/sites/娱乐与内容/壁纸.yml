@@ -1,9 +1,0 @@
-- name: "wallhaven"
-  url: "https://wallhaven.cc/"
-  overseas: true
-  img: "https://wallhaven.cc/favicon.ico"
-  description: "高质量壁纸搜索、浏览与下载社区。"
-  tags:
-    - "壁纸"
-    - "图片搜索"
-    - "高清图片"

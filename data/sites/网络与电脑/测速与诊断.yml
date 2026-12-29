@@ -1,0 +1,98 @@
+- name: "Speedtest"
+  url: "https://www.speedtest.net/"
+  img: "https://www.speedtest.net/favicon.ico"
+  description: "Ookla 提供的互联网连接测速服务，可测试下载、上传速度和延迟。"
+  tags:
+    - "网络测速"
+    - "延迟测试"
+    - "上传速度"
+    - "下载速度"
+
+- name: "ITDOG"
+  url: "https://www.itdog.cn/"
+  img: "https://www.itdog.cn/favicon.ico"
+  description: "多节点网络测试平台，提供 Ping、TCPing、网站测速、路由追踪、MTR 和 DNS 查询。"
+  tags:
+    - "多节点"
+    - "网络测速"
+    - "路由追踪"
+    - "DNS"
+
+- name: "Ping.pe"
+  url: "https://ping.pe/"
+  img: "/images/favicon.ico"
+  description: "从多个地区节点执行 Ping、MTR、Traceroute、TCP 端口和 DNS 测试。"
+  tags:
+    - "连通性测试"
+    - "多节点"
+    - "路由追踪"
+    - "DNS"
+
+- name: "IPIP.net 路由追踪"
+  url: "https://tools.ipip.net/traceroute.php"
+  img: "https://tools.ipip.net/favicon.ico"
+  description: "从国内不同地区和运营商节点执行路由追踪，分析目标地址的网络路径。"
+  tags:
+    - "路由追踪"
+    - "多节点"
+    - "运营商"
+    - "网络诊断"
+
+- name: "OpenTrace"
+  url: "https://github.com/Archeb/opentrace"
+  img: "/images/logos/github.png"
+  description: "跨平台可视化 Traceroute 客户端，用地图展示网络路由节点。"
+  tags:
+    - "路由追踪"
+    - "网络诊断"
+    - "可视化"
+    - "开源"
+
+- name: "Test IPv6"
+  url: "https://test-ipv6.com/"
+  img: "https://test-ipv6.com/images/favicon.ico"
+  description: "检测当前网络的 IPv6 连通性、DNS 支持及双栈配置情况。"
+  tags:
+    - "IPv6"
+    - "连通性测试"
+    - "DNS"
+    - "网络诊断"
+
+- name: "InfoSniper"
+  url: "https://www.infosniper.net"
+  img: "https://www.infosniper.net/favicon.ico"
+  description: "查询 IP 地址的大致地理位置、网络归属和 WHOIS 信息，并在地图中展示。"
+  tags:
+    - "IP查询"
+    - "地理位置"
+    - "WHOIS"
+
+- name: "WorldIP"
+  url: "https://worldip.io/zh"
+  img: "https://worldip.io/assets/images/logo.svg"
+  description: "查询 IP 地址的国家、地区、城市、运营商和 ASN 等归属信息。"
+  tags:
+    - "IP查询"
+    - "地理位置"
+    - "ASN"
+    - "运营商"
+
+- name: "ipdata"
+  url: "https://ipdata.co/"
+  img: "https://ipdata.co/favicon.ico"
+  description: "提供 IP 地理位置、ASN、代理识别和威胁情报数据的查询服务及 API。"
+  tags:
+    - "IP查询"
+    - "地理位置"
+    - "威胁情报"
+    - "API"
+
+- name: "Sniffnet"
+  url: "https://github.com/GyulyVGC/sniffnet"
+  img: "/images/logos/github.png"
+  description: "跨平台网络流量监控应用，可按连接、协议和远端主机分析流量。"
+  tags:
+    - "流量监控"
+    - "网络分析"
+    - "跨平台"
+    - "开源"

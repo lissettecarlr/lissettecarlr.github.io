@@ -1,0 +1,71 @@
+- name: "TradingView"
+  url: "https://cn.tradingview.com/#main-market-summary"
+  overseas: true
+  img: "https://static.tradingview.com/static/images/favicon.ico"
+  description: "金融市场图表与分析平台，提供股票、外汇、加密资产等行情、技术指标和交易观点。"
+  tags:
+    - "金融市场"
+    - "行情"
+    - "技术分析"
+    - "图表"
+
+- name: "金十数据"
+  url: "https://www.jin10.com/"
+  img: "/images/favicon.ico"
+  description: "金融市场资讯与交易数据平台，提供实时快讯、财经日历、行情追踪和市场专题工具。"
+  tags:
+    - "财经资讯"
+    - "市场快讯"
+    - "财经日历"
+    - "行情"
+
+- name: "东方财富数据中心"
+  url: "https://data.eastmoney.com/"
+  img: "/images/favicon.ico"
+  description: "综合财经数据中心，提供资金流向、新股、沪深港通、公告、研报、财报、股东股本和经济数据。"
+  tags:
+    - "财经数据"
+    - "A股"
+    - "资金流向"
+    - "研究报告"
+
+- name: "OKX"
+  url: "https://www.okx.com/cn"
+  overseas: true
+  img: "https://www.okx.com/cdn/assets/imgs/226/EB771F0EE8994DD5.png"
+  description: "数字资产交易平台，提供现货、衍生品、策略交易、赚币和 Web3 钱包等服务。"
+  tags:
+    - "加密货币"
+    - "交易所"
+    - "金融服务"
+
+- name: "OneKey Card"
+  url: "https://card.onekey.so/"
+  overseas: true
+  img: "https://asset.onekey-asset.com/card/_next/static/media/favicon-32x32.9bea6f4b.png"
+  description: "OneKey 提供的虚拟卡服务，用于数字资产相关的支付和消费场景。"
+  tags:
+    - "虚拟卡"
+    - "加密货币"
+    - "支付"
+    - "金融科技"
+
+- name: "eBay"
+  url: "https://www.ebay.com/"
+  img: "https://www.ebay.cn/favicon.ico"
+  description: "全球电子商务交易平台，支持个人和商家发布、购买商品以及跨境交易。"
+  tags:
+    - "电子商务"
+    - "跨境购物"
+    - "商品交易"
+    - "国际"
+
+- name: "Panelook"
+  url: "https://www.panelook.cn/"
+  img: "https://www.panelook.cn/favicon.ico"
+  description: "显示面板产品数据库与采购平台，可查询液晶和 OLED 面板的型号、参数、厂商及供应信息。"
+  tags:
+    - "显示面板"
+    - "产品参数"
+    - "供应商"
+    - "采购"

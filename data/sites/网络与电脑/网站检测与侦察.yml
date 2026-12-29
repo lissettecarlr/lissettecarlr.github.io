@@ -1,0 +1,76 @@
+- name: "站长工具"
+  url: "https://tool.chinaz.com/"
+  img: "https://csstools.chinaz.com/favicon.ico"
+  description: "站长之家提供的综合站长工具平台，包含域名、SEO、IP、DNS、测速及网站检测工具。"
+  tags:
+    - "站长工具"
+    - "域名查询"
+    - "SEO"
+    - "网站检测"
+
+- name: "Web-Check"
+  url: "https://web-check.xyz/"
+  img: "https://web-check.xyz/favicon.svg"
+  description: "开源网站情报与安全检查工具，可检测 DNS、TLS、端口、安全标头、技术栈及站点配置。"
+  tags:
+    - "网站检测"
+    - "安全分析"
+    - "DNS"
+    - "开源"
+
+- name: "LinkChecker"
+  url: "https://link-checker.itea.dev/"
+  img: "https://link-checker.itea.dev/favicon.ico"
+  description: "抓取网页链接并检查响应状态，支持内外链分类、域名统计及失效链接定位。"
+  tags:
+    - "链接检测"
+    - "死链检查"
+    - "网站检测"
+
+- name: "DNSDumpster"
+  url: "https://dnsdumpster.com"
+  img: "https://dnsdumpster.com/favicon.ico"
+  description: "被动 DNS 侦察服务，用于发现域名关联的 DNS 记录、主机和网络结构。"
+  tags:
+    - "DNS"
+    - "子域名查询"
+    - "OSINT"
+
+- name: "Subdomain Center"
+  url: "https://www.subdomain.center/"
+  img: "https://www.subdomain.center/images/logo.png"
+  description: "提供子域名发现和影子 IT 资产查询的数据平台。"
+  tags:
+    - "子域名查询"
+    - "资产发现"
+    - "影子IT"
+
+- name: "OSINT.SH"
+  url: "https://osint.sh/"
+  img: "https://osint.sh/img/favicon.png"
+  description: "集成子域名、DNS 历史、反向 IP、证书和 WHOIS 等查询能力的 OSINT 工具平台。"
+  tags:
+    - "OSINT"
+    - "子域名查询"
+    - "DNS"
+    - "工具合集"
+
+- name: "RustScan"
+  url: "https://github.com/bee-san/RustScan"
+  img: "/images/logos/github.png"
+  description: "使用 Rust 编写的高速端口扫描器，可发现开放端口并衔接 Nmap 扫描。"
+  tags:
+    - "端口扫描"
+    - "Nmap"
+    - "Rust"
+    - "开源"
+
+- name: "MHDDoS"
+  url: "https://github.com/MatrixTM/MHDDoS"
+  img: "/images/logos/github.png"
+  description: "Python 网络压力测试及 DDoS 流量生成工具，包含多种应用层和传输层方法。"
+  tags:
+    - "压力测试"
+    - "DDoS"
+    - "Python"
+    - "开源"

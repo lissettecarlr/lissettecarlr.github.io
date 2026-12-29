@@ -1,0 +1,66 @@
+- name: "QtScrcpy"
+  url: "https://github.com/barry-ran/QtScrcpy"
+  img: "/images/logos/github.png"
+  description: "开源 Android 实时显示与控制工具，可通过 USB 或网络连接设备，无需 Root。"
+  tags:
+    - "客户端"
+    - "跨平台"
+    - "开源"
+    - "Android"
+    - "设备控制"
+
+- name: "Deskreen"
+  url: "https://deskreen.com/zh-CN/"
+  img: "https://deskreen.com/favicon.ico"
+  description: "免费开源的跨平台屏幕共享工具，可经 Wi-Fi 将浏览器设备用作辅助屏幕或演示终端。"
+  tags:
+    - "客户端"
+    - "跨平台"
+    - "开源"
+    - "屏幕共享"
+    - "辅助屏幕"
+
+- name: "spacedesk"
+  url: "https://www.spacedesk.net/"
+  overseas: true
+  img: "https://www.spacedesk.net/wp-content/themes/spacedesk-theme/img/logo-holo.svg"
+  description: "Windows 显示扩展与屏幕镜像软件，可通过 USB、Wi-Fi 或 LAN 将手机、平板及电脑作为辅助显示器。"
+  tags:
+    - "客户端"
+    - "Windows"
+    - "免费"
+    - "辅助屏幕"
+    - "屏幕共享"
+
+- name: "Chrome 远程桌面"
+  url: "https://remotedesktop.google.com/support"
+  overseas: true
+  img: "https://remotedesktop.google.com/favicon.ico"
+  description: "Google 提供的跨设备远程访问和临时远程支持服务。"
+  tags:
+    - "远程桌面"
+    - "远程支持"
+    - "屏幕共享"
+    - "跨平台"
+
+- name: "ShareMouse"
+  url: "https://www.sharemouse.com/"
+  img: "https://www.sharemouse.com/site/assets/files/1094/android-icon-192x192_1.32x0.png"
+  description: "Windows 与 macOS 软件 KVM，可通过局域网共享鼠标、键盘、剪贴板及拖放文件。"
+  tags:
+    - "客户端"
+    - "Windows"
+    - "macOS"
+    - "免费增值"
+    - "软件KVM"
+
+- name: "Synergy"
+  url: "https://symless.com/synergy"
+  img: "https://cdn.prod.website-files.com/5cb7274cc3cc0c1bc1771305/663e09c3c051e46d58a4989f_favicon.png"
+  description: "跨平台软件 KVM，通过局域网让 Windows、macOS 和 Linux 设备共享鼠标、键盘及剪贴板。"
+  tags:
+    - "客户端"
+    - "跨平台"
+    - "付费"
+    - "软件KVM"
+    - "剪贴板共享"

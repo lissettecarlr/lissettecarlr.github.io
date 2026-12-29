@@ -1,0 +1,40 @@
+- name: "v2rayN"
+  url: "https://github.com/2dust/v2rayN"
+  img: "/images/logos/github.png"
+  description: "桌面代理客户端，支持 Xray、sing-box、v2fly 等核心及多种代理协议。"
+  tags:
+    - "代理客户端"
+    - "Xray"
+    - "sing-box"
+    - "跨平台"
+    - "开源"
+
+- name: "v2rayNG"
+  url: "https://github.com/2dust/v2rayNG"
+  img: "/images/logos/github.png"
+  description: "Android 代理客户端，支持 Xray、v2fly 核心和订阅配置导入。"
+  tags:
+    - "代理客户端"
+    - "Android"
+    - "Xray"
+    - "开源"
+
+- name: "Trojan 管理脚本"
+  url: "https://github.com/Jrohy/trojan"
+  img: "/images/logos/github.png"
+  description: "Trojan 服务端安装与管理脚本，支持多用户管理及 Docker 部署。"
+  tags:
+    - "Trojan"
+    - "代理服务端"
+    - "Docker"
+    - "开源"
+
+- name: "Tailscale"
+  url: "https://tailscale.com/docs/concepts/what-is-tailscale"
+  img: "https://tailscale.com/favicon.png"
+  description: "基于 WireGuard 的组网服务，为设备建立加密的点对点覆盖网络。"
+  tags:
+    - "组网"
+    - "Mesh VPN"
+    - "WireGuard"
+    - "远程访问"

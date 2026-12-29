@@ -1,0 +1,98 @@
+- name: "播剧影视发布页"
+  url: "https://www.boju.cc/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "播剧影视最新地址、备用线路及防失联说明页面。"
+  tags:
+    - "影视"
+    - "地址发布"
+    - "备用线路"
+
+- name: "厂长资源发布页"
+  url: "https://www.czzy77.com"
+  img: "/images/favicon.ico"
+  description: "厂长资源旧域名导航页，列出当前主地址和备用入口。"
+  tags:
+    - "影视"
+    - "地址发布"
+    - "备用线路"
+    - "4K"
+
+- name: "4K影视"
+  url: "https://www.4kvm.tv/"
+  img: "/images/favicon.ico"
+  description: "提供 4K 及高清电影、电视剧内容的影视站。"
+  tags:
+    - "影视"
+    - "4K"
+    - "高清"
+    - "电影"
+    - "电视剧"
+
+- name: "海纳TV"
+  url: "https://www.hainatv.net/"
+  img: "/images/favicon.ico"
+  description: "聚合电视剧、综艺、短剧及纪录片内容的影视平台。"
+  tags:
+    - "影视"
+    - "电视剧"
+    - "综艺"
+    - "短剧"
+    - "纪录片"
+
+- name: "爱电影"
+  url: "http://ivdy.com/"
+  img: "/images/favicon.ico"
+  description: "电影和电视剧资源聚合站，打开后会跳转到当前可用域名。"
+  tags:
+    - "影视"
+    - "电影"
+    - "电视剧"
+
+- name: "魔法解析"
+  url: "https://wantwatch.me/"
+  img: "/images/favicon.ico"
+  description: "影视链接解析服务。"
+  tags:
+    - "视频解析"
+    - "影视"
+    - "网页应用"
+
+- name: "奈飞工厂"
+  url: "https://www.netflixgc.com/"
+  img: "/images/favicon.ico"
+  description: "聚合 Netflix 等电影和电视剧资源的影视站。"
+  tags:
+    - "影视"
+    - "Netflix"
+    - "电影"
+    - "电视剧"
+
+- name: "看片狂人防迷路页"
+  url: "https://kuangren.us/"
+  img: "/images/favicon.ico"
+  description: "看片狂人最新地址获取及防失联页面。"
+  tags:
+    - "影视"
+    - "地址发布"
+    - "防失联"
+
+- name: "爱壹帆"
+  url: "https://www.iyf.lv/"
+  img: "/images/favicon.ico"
+  description: "聚合电影、剧集、综艺和动漫，并提供高清及 4K 内容的影视平台。"
+  tags:
+    - "影视"
+    - "电影"
+    - "电视剧"
+    - "综艺"
+    - "4K"
+
+- name: "LIBVIO"
+  url: "https://libvio.app/"
+  img: "/images/favicon.ico"
+  description: "LIBVIO 永久发布页，用于获取当前影视站地址和备用线路。"
+  tags:
+    - "影视"
+    - "地址发布"
+    - "备用线路"

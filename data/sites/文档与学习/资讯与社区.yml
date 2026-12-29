@@ -1,0 +1,72 @@
+- name: "Solidot"
+  url: "https://www.solidot.org/"
+  img: "https://www.solidot.org/favicon.ico"
+  description: "面向中文读者的科技资讯网站，报道开源、信息安全、互联网和硬科技等主题。"
+  tags:
+    - "科技资讯"
+    - "开源"
+    - "信息安全"
+    - "中文"
+
+- name: "科技爱好者周刊"
+  url: "https://github.com/ruanyf/weekly"
+  img: "/images/logos/github.png"
+  description: "阮一峰主理、每周五发布的科技周刊，汇集科技文章、开发工具、资源推荐和行业动态。"
+  tags:
+    - "科技资讯"
+    - "周刊"
+    - "工具推荐"
+    - "开源"
+
+- name: "Hacker News"
+  url: "https://news.ycombinator.com/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "Y Combinator 运营的科技社交新闻站，内容聚焦编程、创业、科学和技术行业讨论。"
+  tags:
+    - "科技资讯"
+    - "创业"
+    - "编程"
+    - "英文"
+
+- name: "V2EX"
+  url: "https://www.v2ex.com/"
+  overseas: true
+  img: "https://www.v2ex.com/static/favicon.ico"
+  description: "以分享与探索为主题的中文社区，设有编程、技术、创业、设计和生活等讨论节点。"
+  tags:
+    - "中文社区"
+    - "技术讨论"
+    - "开发者"
+    - "主题论坛"
+
+- name: "LINUX DO"
+  url: "https://linux.do/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "中文互联网交流社区，讨论人工智能、软件开发、开发工具、开源项目和数字生活等话题。"
+  tags:
+    - "中文社区"
+    - "技术讨论"
+    - "AI"
+    - "开发者"
+
+- name: "HelloGitHub"
+  url: "https://github.com/521xueweihan/HelloGitHub/tree/master"
+  img: "/images/logos/github.png"
+  description: "以月刊形式分享有趣、入门级的开源项目、开源书籍、实战项目和企业级项目。"
+  tags:
+    - "开源项目"
+    - "项目推荐"
+    - "月刊"
+    - "入门资源"
+
+- name: "中国独立开发者项目列表"
+  url: "https://github.com/1c7/chinese-independent-developer"
+  img: "/images/logos/github.png"
+  description: "收集并展示中国独立开发者及其产品的社区维护项目列表，便于发现项目和开发者。"
+  tags:
+    - "独立开发"
+    - "项目推荐"
+    - "产品目录"
+    - "中国开发者"

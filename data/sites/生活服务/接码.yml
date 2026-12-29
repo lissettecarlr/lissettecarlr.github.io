@@ -1,0 +1,40 @@
+- name: "Receive-SMSS"
+  url: "https://receive-smss.com/"
+  img: "/images/favicon.ico"
+  description: "提供多个国家和地区的公共共享号码，用于接收公开显示的短信。"
+  tags:
+    - "短信接收"
+    - "公共号码"
+    - "临时号码"
+    - "多国号码"
+
+- name: "SMS-Man"
+  url: "https://sms-man.com/cn"
+  img: "/images/favicon.ico"
+  description: "提供一次性短信激活和较长期号码租用的付费虚拟号码服务。"
+  tags:
+    - "短信接收"
+    - "虚拟号码"
+    - "号码租用"
+    - "付费"
+    - "API"
+
+- name: "Grizzly SMS"
+  url: "https://grizzlysms.com/cn/countries/japan"
+  img: "/images/favicon.ico"
+  description: "提供多国家虚拟号码，用于接收网站和应用的注册验证短信。"
+  tags:
+    - "短信接收"
+    - "虚拟号码"
+    - "付费"
+    - "多国号码"
+
+- name: "Tiger SMS"
+  url: "https://tiger-sms.com/#howitworks"
+  img: "/images/favicon.ico"
+  description: "按次购买虚拟号码并接收平台验证码的付费短信激活服务。"
+  tags:
+    - "短信接收"
+    - "虚拟号码"
+    - "付费"
+    - "API"

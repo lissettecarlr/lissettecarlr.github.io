@@ -1,0 +1,98 @@
+- name: "PanSou"
+  url: "https://github.com/fish2018/pansou"
+  img: "/images/logos/github.png"
+  description: "高性能网盘资源搜索 API，聚合多个搜索来源并支持插件化扩展。"
+  tags:
+    - "网盘搜索"
+    - "资源索引"
+    - "API"
+    - "开源"
+
+- name: "盘友圈"
+  url: "https://panyq.com"
+  img: "https://panyq.com/favicon.ico"
+  description: "网盘资源搜索与索引服务。"
+  tags:
+    - "网盘搜索"
+    - "资源索引"
+    - "网盘资源"
+
+- name: "AnyBT"
+  url: "https://anybt.eth.limo/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "基于去中心化域名入口的磁力资源搜索应用。"
+  tags:
+    - "磁力搜索"
+    - "去中心化"
+    - "BT资源"
+    - "Web3"
+
+- name: "磁力狐"
+  url: "https://bt31.foxs.vip/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "磁力资源搜索服务。"
+  tags:
+    - "磁力搜索"
+    - "BT资源"
+    - "资源索引"
+
+- name: "无极磁力"
+  url: "https://cili.st/"
+  img: "/images/favicon.ico"
+  description: "无极磁链的官方域名发布页，并非直接磁力搜索页面。"
+  tags:
+    - "磁力搜索"
+    - "地址发布"
+    - "BT资源"
+
+- name: "磁力猫地址发布页"
+  url: "https://xn--vur557cbpe6y0c.lol/"
+  img: "/images/favicon.ico"
+  description: "磁力猫最新地址及备用域名发布页。"
+  tags:
+    - "磁力搜索"
+    - "地址发布"
+    - "BT资源"
+
+- name: "歌曲宝"
+  url: "https://www.gequbao.com/"
+  img: "https://www.gequbao.com/favicon.ico"
+  description: "MP3 歌曲搜索及下载服务。"
+  tags:
+    - "音乐搜索"
+    - "MP3"
+    - "音乐下载"
+
+- name: "Gopeed"
+  url: "https://github.com/GopeedLab/gopeed"
+  img: "/images/logos/github.png"
+  description: "使用 Go 与 Flutter 开发的开源跨平台下载管理器，支持 HTTP、BitTorrent、Magnet 和 ed2k。"
+  tags:
+    - "客户端"
+    - "跨平台"
+    - "开源"
+    - "下载器"
+    - "BitTorrent"
+
+- name: "Hitomi Downloader"
+  url: "https://github.com/KurtBestor/Hitomi-Downloader"
+  img: "/images/logos/github.png"
+  description: "桌面媒体下载管理器，支持从多个网站下载图片、视频、音频及文本内容。"
+  tags:
+    - "客户端"
+    - "Windows"
+    - "免费"
+    - "下载器"
+    - "媒体下载"
+
+- name: "LinkSwift"
+  url: "https://github.com/hmjz100/LinkSwift"
+  img: "/images/logos/github.png"
+  description: "用户脚本，可提取多个网盘的下载地址并发送至 IDM、Aria2 等下载器。"
+  tags:
+    - "网盘下载"
+    - "用户脚本"
+    - "Aria2"
+    - "开源"

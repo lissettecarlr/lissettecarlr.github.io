@@ -1,0 +1,110 @@
+- name: "BandwagonHost"
+  url: "https://bandwagonhost.com/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "VPS 服务商，主要提供美国节点及面向中国网络的部分线路产品。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "美国"
+    - "云服务器"
+    - "CN2"
+
+- name: "DMIT"
+  url: "https://www.dmit.io/"
+  img: "/images/favicon.ico"
+  description: "VPS 与服务器托管服务商，提供美国、香港、日本等节点及面向亚洲网络的优化线路。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "国际"
+    - "云服务器"
+    - "优化线路"
+
+- name: "AkkoCloud"
+  url: "https://www.akkocloud.com/"
+  img: "/images/favicon.ico"
+  description: "VPS 与独立服务器服务商，提供美国、德国、英国及香港等节点和部分 CN2 GIA 线路。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "国际"
+    - "云服务器"
+    - "CN2"
+
+- name: "CloudCone"
+  url: "https://cloudcone.com/"
+  img: "/images/favicon.ico"
+  description: "VPS 服务商，提供按年或按月计费的 KVM 虚拟服务器、SSD 存储、VNC 与 DDoS 防护。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "美国"
+    - "KVM"
+    - "DDoS防护"
+
+- name: "RackNerd"
+  url: "https://www.racknerd.com/"
+  img: "/images/favicon.ico"
+  description: "美国主机服务商，提供 KVM VPS、独立服务器、虚拟主机和机柜托管。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "美国"
+    - "KVM"
+    - "独立服务器"
+
+- name: "Spartan Host"
+  url: "https://spartanhost.org/"
+  img: "/images/favicon.ico"
+  description: "美国 VPS 服务商，提供 Seattle、Dallas、Ashburn 节点的 KVM VPS、存储服务器及 DDoS 防护。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "美国"
+    - "KVM"
+    - "DDoS防护"
+
+- name: "ConoHa"
+  url: "https://www.conoha.jp/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "日本 GMO Internet Group 旗下云服务，提供 VPS、游戏服务器和网站托管产品。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "日本"
+    - "云服务器"
+    - "游戏服务器"
+
+- name: "Alwyzon"
+  url: "https://www.alwyzon.com/"
+  img: "/images/favicon.ico"
+  description: "奥地利云基础设施服务商，主要提供欧洲节点 VPS、云服务器和独立服务器。"
+  tags:
+    - "VPS"
+    - "付费"
+    - "奥地利"
+    - "云服务器"
+    - "欧洲"
+
+- name: "GoDaddy"
+  url: "https://www.godaddy.com/"
+  overseas: true
+  img: "/images/favicon.ico"
+  description: "域名注册与网站服务商，提供域名、主机、建站、企业邮箱和 SSL 证书。"
+  tags:
+    - "域名注册"
+    - "付费"
+    - "国际"
+    - "网站托管"
+    - "SSL证书"
+
+- name: "NameBeta"
+  url: "https://namebeta.com/"
+  img: "https://namebeta.com/favicon.ico"
+  description: "比较域名在不同注册商的注册、续费和转入价格。"
+  tags:
+    - "域名价格"
+    - "注册商比较"
+    - "域名注册"
